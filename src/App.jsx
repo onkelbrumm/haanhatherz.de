@@ -63,6 +63,7 @@ const PARTICIPANT_LINKS = {
   'Sonnenglück': 'https://www.bioladen-sonnenglueck.de',
   "Suki's Boutique": 'https://www.sukis.de/',
   'Supernah': 'https://supernah.de/',
+  'Theraqua': 'https://www.theraqua.de/',
   'Whirlpool': 'https://whirlpoolhaan.de/',
   'Wollehaus': 'https://wollehaus.de',
 }
