@@ -267,7 +267,7 @@ function App() {
 
           <div className="stats-grid stats-grid--three">
             <div className="stat-card">
-              <Counter target={0} money />
+              <Counter target={1026.88} money />
               <p className="stat-label">Bisher gespendet</p>
             </div>
             <div className="stat-card">
