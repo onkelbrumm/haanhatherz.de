@@ -233,26 +233,30 @@ function App() {
           <p className="eyebrow">Eine Aktion des Haaner Einzelhandels</p>
           <h1>Gemeinschaft stärken.</h1>
           <p className="hero-text">
-            Am Black Friday 2025 haben teilnehmende Geschäfte aus Haan und
-            Gruiten einen Teil ihres Umsatzes an lokale Initiativen gespendet
-            – ein Zeichen für bewussten Konsum statt großer Rabattschlachten.
+            Am Black Friday 2025 und 2026 haben teilnehmende Geschäfte aus
+            Haan und Gruiten einen Teil ihres Umsatzes an lokale Initiativen
+            gespendet – ein Zeichen für bewussten Konsum statt großer
+            Rabattschlachten.
           </p>
           <p className="hero-note">
-            🎉 Auch 2026 ist Haan hat Herz wieder dabei – am Black Friday,
-            27. November 2026.
+            🎉 Danke an alle, die am Black Friday, 27. November 2026, dabei
+            waren!
           </p>
           <a href="#2026" className="button">
-            Für 2026 anmelden
+            Zum Rückblick 2026
           </a>
         </section>
 
         <section id="2026" className="join">
-          <h2>Black Friday 2026</h2>
+          <h2>Danke für Black Friday 2026!</h2>
           <p className="join-intro">
-            Auch 2026 ist Haan hat Herz wieder dabei – am Black Friday,
-            27. November 2026. Geschäfte aus Haan und Gruiten, die
-            mitmachen möchten, sind herzlich eingeladen. Die Spenden gehen
-            2026 an den Du-Ich-Wir e.V. in Erkrath.
+            Was für ein toller Tag! Am 27. November 2026 haben Geschäfte aus
+            Haan und Gruiten gemeinsam ein starkes Zeichen für die
+            Gemeinschaft gesetzt – Spenden statt Rabatte. Ein riesengroßes
+            Dankeschön an alle teilnehmenden Geschäfte und an alle, die bei
+            ihnen eingekauft haben! Die Spenden gehen an den Du-Ich-Wir e.V.
+            in Erkrath und trudeln nach und nach ein. Den aktuellen Stand
+            zeigt der Zähler unten.
           </p>
 
           <figure className="poster">
@@ -285,7 +289,8 @@ function App() {
 
           <h3 className="year-2025-subheading">Die teilnehmenden Geschäfte</h3>
           <p className="participants-intro">
-            Diese Geschäfte sind 2026 bereits dabei.
+            Diese {PARTICIPANTS_2026.length} Geschäfte haben 2026 mitgemacht –
+            vielen Dank!
           </p>
           <div className="participants-grid participants-grid--current">
             {PARTICIPANTS_2026.map((participant) => {
@@ -331,7 +336,9 @@ function App() {
             </div>
           </div>
 
-          <p className="join-cta">Wer mitmachen möchte, meldet sich bei:</p>
+          <p className="join-cta">
+            Wer bei der nächsten Aktion mitmachen möchte, meldet sich bei:
+          </p>
           <div className="join-grid">
             <div className="join-card">
               <img
