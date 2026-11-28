@@ -438,10 +438,27 @@
   object-fit: contain;
 }
 
+.participants-grid--past {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.participants-grid--past .participant-card {
+  width: 100px;
+  padding: 12px;
+}
+
 .participants-grid--past .participant-card img {
-  width: 50%;
-  height: 50%;
   filter: grayscale(1);
+}
+
+@media (max-width: 520px) {
+  .participants-grid--past .participant-card {
+    width: 84px;
+    padding: 10px;
+  }
 }
 
 .participants-grid--current {
