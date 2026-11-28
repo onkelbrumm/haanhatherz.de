@@ -74,21 +74,6 @@ const NAV_LINKS = [
   { href: '#kontakt', label: 'Kontakt' },
 ]
 
-const STEPS = [
-  {
-    title: 'Black Friday 2025',
-    text: 'Teilnehmende Geschäfte aus Haan haben einen individuellen Prozentsatz ihres Tagesumsatzes oder des Umsatzes ausgewählter Artikel gespendet.',
-  },
-  {
-    title: 'Bewusster Konsum',
-    text: 'Ein Statement gegen übermäßigen Konsum und große Rabattschlachten – für Nachhaltigkeit und Gemeinschaft.',
-  },
-  {
-    title: '17 Geschäfte',
-    text: '2025 haben 17 Haaner Einzelhändlerinnen und Einzelhändler bei der Aktion mitgemacht.',
-  },
-]
-
 const INITIATIVES = [
   {
     title: 'Förderkreis Kipkel e.V.',
@@ -387,17 +372,6 @@ function App() {
               <Counter target={17} />
               <p className="stat-label">Teilnehmende Geschäfte</p>
             </div>
-          </div>
-
-          <h3 className="year-2025-subheading">Die Aktion</h3>
-          <div className="services-grid">
-            {STEPS.map((step) => (
-              <div key={step.title} className="service-card">
-                <span className="service-mark" aria-hidden="true" />
-                <h4>{step.title}</h4>
-                <p>{step.text}</p>
-              </div>
-            ))}
           </div>
 
           <h3 className="year-2025-subheading">Die teilnehmenden Geschäfte</h3>

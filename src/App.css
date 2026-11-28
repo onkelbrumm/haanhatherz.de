@@ -363,41 +363,6 @@
   margin: 64px 0 32px;
 }
 
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 32px;
-}
-
-.service-card {
-  padding: 40px 24px;
-  border-radius: 16px;
-  background: var(--red-tint);
-  text-align: left;
-}
-
-.service-mark {
-  display: block;
-  width: 40px;
-  height: 6px;
-  border-radius: 3px;
-  background: var(--red-line);
-  margin-bottom: 20px;
-}
-
-.service-card h4 {
-  font-family: var(--heading);
-  font-weight: 400;
-  font-size: 24px;
-  color: var(--black);
-  margin: 0 0 12px;
-}
-
-.service-card p {
-  color: var(--text-muted);
-  line-height: 1.6;
-}
-
 /* Participants */
 
 .participants-intro {
