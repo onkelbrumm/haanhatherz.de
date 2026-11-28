@@ -404,7 +404,7 @@ function App() {
           <p className="participants-intro">
             Diese Haaner Geschäfte haben 2025 bei Haan hat Herz mitgemacht.
           </p>
-          <div className="participants-grid">
+          <div className="participants-grid participants-grid--past">
             {PARTICIPANTS.map((participant) => (
               <div key={participant.name} className="participant-card">
                 <img src={participant.src} alt={participant.name} />
