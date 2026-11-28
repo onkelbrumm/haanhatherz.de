@@ -265,7 +265,7 @@ function App() {
             <figcaption>Plakat anklicken, um es groß zu öffnen.</figcaption>
           </figure>
 
-          <div className="stats-grid stats-grid--three">
+          <div className="stats-grid stats-grid--spaced">
             <div className="stat-card">
               <Counter target={1026.88} money />
               <p className="stat-label">Bisher gespendet</p>
@@ -274,10 +274,13 @@ function App() {
               <Counter target={PARTICIPANTS_2026.length} />
               <p className="stat-label">Teilnehmende Geschäfte</p>
             </div>
+            {/* Countdown vorerst ausgesetzt (Aktion 2026 vorbei). Zum Reaktivieren
+                Klasse auf "stats-grid stats-grid--three" zurücksetzen:
             <div className="stat-card">
               <Countdown month={10} day={27} />
               <p className="stat-label">Tage bis zum nächsten Black Friday</p>
             </div>
+            */}
           </div>
 
           <h3 className="year-2025-subheading">Die teilnehmenden Geschäfte</h3>
